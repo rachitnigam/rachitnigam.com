@@ -190,14 +190,24 @@ title = "PhD Committees"
 style = "compact"
 
 [[sections.entries]]
-title = "Dustin Jammer"
-context = "MIT"
-date = ["Adam Chlipala"]
+title = "Tanner Andrulis"
+context = "MIT (Thesis Committee)"
+date = ["Vivienne Sze & Joel Emer"]
 
 [[sections.entries]]
-title = "Jingtao Xia "
-context = "UCSB"
+title = "Christos Zarkos"
+context = "MIT (RQE Committee)"
+date = ["Christina Delimitrou"]
+
+[[sections.entries]]
+title = "Jingtao Xia"
+context = "UCSB (Thesis Committee)"
 date = ["Jonathan Balkind & Ben Hardekopf"]
+
+[[sections.entries]]
+title = "Dustin Jammer"
+context = "MIT (Thesis Committee)"
+date = ["Adam Chlipala"]
 
 [[publication_sections]]
 title = "Conference Publications"
