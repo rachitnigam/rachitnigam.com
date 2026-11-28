@@ -147,7 +147,7 @@ style = "service"
 
 [[sections.entries]]
 role = "Program Committee"
-labels = ["PLDI 25", "MICRO 26", "ASPLOS 26"]
+labels = ["PLDI 25", "MICRO 26", "ASPLOS 27"]
 
 [[sections.entries]]
 role = "Reviewer"
