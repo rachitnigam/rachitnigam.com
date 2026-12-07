@@ -1,23 +1,46 @@
 +++
 title = "Systems & Specs"
 date = 2026-12-06
-draft = false
+draft = true
 
 [extra]
 summary = "The bitter lesson cometh"
 +++
 
-> **Summary.** I think the trade-off space of PL techniques has dramatically shifted because of LLMs.
+<!-- > **Summary.** I think the trade-off space of PL techniques has dramatically shifted because of LLMs.
 > Because of this, I think we need to reconsider what kinds of PL research will remain long-term impactful.
 > My thesis is that PL ideas need to scale with the "intelligence" explosion of LLMs; I suggest two concrete approaches:
 > 1. *Build substantially larger systems.*
-> 2. *Work on significantly more complex system specifications.*
+> 2. *Work on significantly more complex system specifications.* -->
+
+I usually characterize research problems as needing to be both *interesting* and *important*.
+A problem is *interesting* if there is opportunity to discover new approaches or reframe how we think about existing ideas.
+An *important* problem is one that can have impact in the world.
+The style of impact---theoretical or practical---and the time frame over which it occurs---in the next 5 years or 50---is dependent on the researcher.
+Developing this *theory of impact* is a really important part of being an effective researcher because it informs how we pick problems and how we solve them.
+
+
+This blog post is my articulation of *my* theory of impact and my goal is to set up my premises and drive out some conclusions.
+I think people can reasonably disagree with both the premises and the conclusions (and I would love to hear why!)
+Here are my premises:
+1. Systems research is (a) often about trade-offs instead of finding a right answer, and (b) requires us to actually build interesting systems.
+2. LLMs will continue improving at writing code and writing formal proofs.
+3. Because of (2), systems can be developed at a much faster pace than they used to be.
+
+## Systems Research
+
+Building useful systems is all about playing within a trade-off space.
+For example, if you want to build a new CPU, you have to worry about power consumption, performance (latency or throughput), and the area (physical resources).
+Because trade-off spaces tend to be complex, there is rarely an "obviously right answer" when building a system: a faster CPU will often be more power hungry and require more resources; a simpler processor might require the compiler to be substantially more intelligent.
+
+A good systems research project, then, is all about exploring new trade-offs: maybe there is a new technology (like high bandwidth memory) that changes the costs assumed by previous systems; maybe a new capability exists (like formal verification) that changes how the abstractions of a system interact with each other.
+
 
 ## Arc of a Research Project
 
 <center>
 <figure>
-<img src="/img/timeline.svg" alt="Company logo">
+<img src="{{get_url(path="/img/timeline.svg" )}}" alt="timeline of a research project">
 <figcaption>
 Fig. 1: Timeline of a research project.
 </figcaption>
