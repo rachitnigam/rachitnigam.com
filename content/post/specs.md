@@ -1,7 +1,7 @@
 +++
 title = "Systems & Specs"
 date = 2026-12-06
-draft = true
+draft = false
 
 [extra]
 summary = "The bitter lesson cometh"
