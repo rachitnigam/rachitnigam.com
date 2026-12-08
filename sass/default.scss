@@ -59,6 +59,11 @@ $font-mono: 'Source Code Pro', monospace;
       flex-wrap: wrap;
     }
   }
+
+  figure {
+    width: 120%;
+    margin-left: -2.5em;
+  }
 }
 
 .portrait-title h1,
@@ -589,6 +594,8 @@ div.footnotes {
     text-align: right;
     flex: 0 0 90px;
   }
+
+
 }
 
 @media screen and (min-width: 1130px) {
@@ -663,6 +670,7 @@ a.nav-item:last-child {
   a.nav-item {
     margin-left: 0.5em;
   }
+
 }
 
 details {
