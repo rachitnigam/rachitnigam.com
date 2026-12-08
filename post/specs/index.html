@@ -102,7 +102,7 @@ I think people can reasonably disagree with both the premises and the conclusion
 Here are my premises:</p>
 <ol>
 <li>Systems research is (a) often about trade-offs instead of finding a right answer, and (b) requires us to actually build realistic systems.</li>
-<li>LLMs are already really good at writing code and formal proofs. They will like continue to improve at both these tasks.</li>
+<li>LLMs are already really good at writing code and formal proofs. They will likely continue to improve at both these tasks.</li>
 <li>As a consequence of (2), systems can be developed at a much faster pace than they used to be.</li>
 </ol>
 <h2 id="systems-research">Systems Research</h2>
@@ -139,8 +139,8 @@ The improvement in mathematical performance of LLMs comes from improved post tra
 Because of this, I think the <strong>key premise</strong> from the previous paragraph does not hold anymore: the speed of LLM improvement might expose a systems problem or a specific technique to solve it to being rendered obsolete by the time we are done building the system.
 This is a <strong>new risk in systems research</strong>.</p>
 <h2 id="predicting-model-performance">Predicting Model Performance</h2>
-<p>A possible solution that people are tempted to suggest is to attempt to predict how LLMs are going to change in the next two years; roughly the length of a systems project.
-There are two reasons that I do not think it is viable to do this in any accurate manner:</p>
+<p>One possible way of addressing this new risk is to attempt to predict what kinds of problems LLMs are going to continue finding challenging and use that to motivate the kinds of systems problems we should work on.
+There are two reasons that cause me to question the viability of this approach:</p>
 <ol>
 <li>The general public, i.e., anyone not currently working at a frontier lab, does not have access to even the <em>current best models</em> which <a rel="noopener nofollow noreferrer external" target="_blank" href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2">labs refuse to release</a>.</li>
 <li>Worse still, the general public has no sense of the scaling in ongoing pre-training runs. Recent <a rel="noopener nofollow noreferrer external" target="_blank" href="https://openai.com/index/perplexity-and-intelligence/">disclosures about perplexity loss</a> should make us even more certain that it is hard to predict model improvement from the outside.</li>
@@ -158,7 +158,8 @@ I do not place any specific priors on what that cost is.</p>
 I personally think this is a fine approach but it requires systems work to give up on the attention and short-term impact we have historically had.
 Unfortunately for me, I am drawn to computer science precisely because it has short-term impact on the world.</p>
 <p>The second choice is to design a theory of impact that somehow allows systems research to scale with LLM improvements.
-Here is my initial attempt at articulating two possible ways:</p>
+In other, <em>figure out a way to do systems research that automatically benefits from improving model performance</em>.
+I think there are two possible ways to do this:</p>
 <p><strong>Systems.</strong>
 Academic systems research is often limited to smaller pieces of the systems stack.
 Building a new architecture? Keep the same source language and compiler stack? Building a new compiler? Make it work on existing machines.

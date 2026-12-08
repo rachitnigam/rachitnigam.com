@@ -33,7 +33,7 @@ I think people can reasonably disagree with both the premises and the conclusion
 Here are my premises:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;Systems research is (a) often about trade-offs instead of finding a right answer, and (b) requires us to actually build realistic systems.&lt;/li&gt;
-&lt;li&gt;LLMs are already really good at writing code and formal proofs. They will like continue to improve at both these tasks.&lt;/li&gt;
+&lt;li&gt;LLMs are already really good at writing code and formal proofs. They will likely continue to improve at both these tasks.&lt;/li&gt;
 &lt;li&gt;As a consequence of (2), systems can be developed at a much faster pace than they used to be.&lt;/li&gt;
 &lt;/ol&gt;
 &lt;h2 id=&quot;systems-research&quot;&gt;Systems Research&lt;/h2&gt;
@@ -70,8 +70,8 @@ The improvement in mathematical performance of LLMs comes from improved post tra
 Because of this, I think the &lt;strong&gt;key premise&lt;/strong&gt; from the previous paragraph does not hold anymore: the speed of LLM improvement might expose a systems problem or a specific technique to solve it to being rendered obsolete by the time we are done building the system.
 This is a &lt;strong&gt;new risk in systems research&lt;/strong&gt;.&lt;/p&gt;
 &lt;h2 id=&quot;predicting-model-performance&quot;&gt;Predicting Model Performance&lt;/h2&gt;
-&lt;p&gt;A possible solution that people are tempted to suggest is to attempt to predict how LLMs are going to change in the next two years; roughly the length of a systems project.
-There are two reasons that I do not think it is viable to do this in any accurate manner:&lt;/p&gt;
+&lt;p&gt;One possible way of addressing this new risk is to attempt to predict what kinds of problems LLMs are going to continue finding challenging and use that to motivate the kinds of systems problems we should work on.
+There are two reasons that cause me to question the viability of this approach:&lt;/p&gt;
 &lt;ol&gt;
 &lt;li&gt;The general public, i.e., anyone not currently working at a frontier lab, does not have access to even the &lt;em&gt;current best models&lt;/em&gt; which &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://darioamodei.com/post/we-must-pace-the-frontier-part-2&quot;&gt;labs refuse to release&lt;/a&gt;.&lt;/li&gt;
 &lt;li&gt;Worse still, the general public has no sense of the scaling in ongoing pre-training runs. Recent &lt;a rel=&quot;noopener nofollow noreferrer external&quot; target=&quot;_blank&quot; href=&quot;https://openai.com/index/perplexity-and-intelligence/&quot;&gt;disclosures about perplexity loss&lt;/a&gt; should make us even more certain that it is hard to predict model improvement from the outside.&lt;/li&gt;
@@ -89,7 +89,8 @@ I do not place any specific priors on what that cost is.&lt;/p&gt;
 I personally think this is a fine approach but it requires systems work to give up on the attention and short-term impact we have historically had.
 Unfortunately for me, I am drawn to computer science precisely because it has short-term impact on the world.&lt;/p&gt;
 &lt;p&gt;The second choice is to design a theory of impact that somehow allows systems research to scale with LLM improvements.
-Here is my initial attempt at articulating two possible ways:&lt;/p&gt;
+In other, &lt;em&gt;figure out a way to do systems research that automatically benefits from improving model performance&lt;/em&gt;.
+I think there are two possible ways to do this:&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Systems.&lt;/strong&gt;
 Academic systems research is often limited to smaller pieces of the systems stack.
 Building a new architecture? Keep the same source language and compiler stack? Building a new compiler? Make it work on existing machines.
