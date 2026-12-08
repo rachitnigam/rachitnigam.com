@@ -24,7 +24,7 @@ This blog post is my articulation of *my* theory of impact and my goal is to set
 I think people can reasonably disagree with both the premises and the conclusions (and I would love to hear why!)
 Here are my premises:
 1. Systems research is (a) often about trade-offs instead of finding a right answer, and (b) requires us to actually build realistic systems.
-2. LLMs are already really good at writing code and formal proofs. They will like continue to improve at both these tasks.
+2. LLMs are already really good at writing code and formal proofs. They will likely continue to improve at both these tasks.
 3. As a consequence of (2), systems can be developed at a much faster pace than they used to be.
 
 ## Systems Research
@@ -70,8 +70,8 @@ This is a **new risk in systems research**.
 
 ## Predicting Model Performance
 
-A possible solution that people are tempted to suggest is to attempt to predict how LLMs are going to change in the next two years; roughly the length of a systems project.
-There are two reasons that I do not think it is viable to do this in any accurate manner:
+One possible way of addressing this new risk is to attempt to predict what kinds of problems LLMs are going to continue finding challenging and use that to motivate the kinds of systems problems we should work on.
+There are two reasons that cause me to question the viability of this approach:
 
 1. The general public, i.e., anyone not currently working at a frontier lab, does not have access to even the *current best models* which [labs refuse to release][memo-2].
 2. Worse still, the general public has no sense of the scaling in ongoing pre-training runs. Recent [disclosures about perplexity loss][perplexity-loss] should make us even more certain that it is hard to predict model improvement from the outside.
@@ -91,7 +91,8 @@ I personally think this is a fine approach but it requires systems work to give 
 Unfortunately for me, I am drawn to computer science precisely because it has short-term impact on the world.
 
 The second choice is to design a theory of impact that somehow allows systems research to scale with LLM improvements.
-Here is my initial attempt at articulating two possible ways:
+In other, *figure out a way to do systems research that automatically benefits from improving model performance*.
+I think there are two possible ways to do this:
 
 **Systems.**
 Academic systems research is often limited to smaller pieces of the systems stack.
