@@ -63,7 +63,7 @@ This means that it is likely that is the system building portion is successful, 
 
 Figure 2 places the timeline of a systems project in the context of how quickly LLM capability has improved.
 In December 2025, LLMs were able to solve the Putnam math problems---a set of competition problems for undergraduate students.
-By December 2026, they have produced proofs for some of the most important problems in mathematics such as the Naiver-Stokes and the Generalized Reimann hypothesis.
+By December 2026, they have produced proofs for some of the most important problems in mathematics such as the Navier-Stokes and the Generalized Reimann hypothesis.
 The improvement in mathematical performance of LLMs comes from improved post training on coding and formal mathematics problems which means it is a good proxy of how quickly LLMs can develop systems.
 Because of this, I think the **key premise** from the previous paragraph does not hold anymore: the speed of LLM improvement might expose a systems problem or a specific technique to solve it to being rendered obsolete by the time we are done building the system.
 This is a **new risk in systems research**.
