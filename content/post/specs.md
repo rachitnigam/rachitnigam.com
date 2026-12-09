@@ -96,7 +96,7 @@ I think there are two possible ways to do this:
 
 **Systems.**
 Academic systems research is often limited to smaller pieces of the systems stack.
-Building a new architecture? Keep the same source language and compiler stack? Building a new compiler? Make it work on existing machines.
+Building a new architecture? Keep the same source language and compiler stack. Building a new compiler? Make it work on existing machines.
 One way to scale with LLMs is to work on increasingly larger systems: as LLM capabilities increase, focus on redesigning larger parts of the systems stack and make the contribution of your work the articulation of the design principles of your new stack.
 I think this approach comports with how systems researchers already think about their work; the only change is the scale.
 
