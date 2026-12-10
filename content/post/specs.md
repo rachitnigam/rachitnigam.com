@@ -50,7 +50,7 @@ Next, we build a system which usually takes anywhere from 12--18 months and eval
 Finally, we publish (and publicize) the work, help industrial partners push the ideas into production.
 
 A **key premise** in this structure is that *neither the problem nor the techniques change between when the ideas have been synthesized and when the system finishes development*.
-This means that it is likely that is the system building portion is successful, then the system can have impact.
+This means that *if* the system building portion was successful, then the system would likely have impact.
 
 <center>
 <figure>
