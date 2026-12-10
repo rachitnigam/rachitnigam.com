@@ -54,7 +54,7 @@ The first phase is &lt;em&gt;synthesis&lt;/em&gt;, where we play with existing s
 Next, we build a system which usually takes anywhere from 12–18 months and evaluate it on the metrics determined from the synthesis.
 Finally, we publish (and publicize) the work, help industrial partners push the ideas into production.&lt;/p&gt;
 &lt;p&gt;A &lt;strong&gt;key premise&lt;/strong&gt; in this structure is that &lt;em&gt;neither the problem nor the techniques change between when the ideas have been synthesized and when the system finishes development&lt;/em&gt;.
-This means that it is likely that is the system building portion is successful, then the system can have impact.&lt;/p&gt;
+This means that &lt;em&gt;if&lt;/em&gt; the system building portion was successful, then the system would likely have impact.&lt;/p&gt;
 &lt;center&gt;
 &lt;figure&gt;
 &lt;img src=&quot;https://people.csail.mit.edu/rachit/img/llms.svg&quot; alt=&quot;timeline of a research project&quot;&gt;
